@@ -1,0 +1,11 @@
+topic_id,title,field_category,required_skills,difficulty,description
+1,AI-Powered Student Grade Predictor,Artificial Intelligence,Python Scikit-Learn Pandas Machine Learning,Intermediate,Predicts student academic performance based on study habits and historical data using regression algorithms.
+2,E-Commerce Web Platform with Payment Gateway,Web Development,HTML CSS JavaScript React Node.js MongoDB,Intermediate,Full-stack web application featuring product catalogs user authentication and integrated payment processing.
+3,Network Intrusion Detection System,Cybersecurity,Python Scikit-Learn Networking Wireshark Linux,Advanced,Detects malicious traffic patterns and potential security breaches using supervised machine learning models.
+4,Automated Plant Disease Detection App,Computer Vision,Python PyTorch OpenCV Deep Learning CNN,Advanced,Mobile-friendly app that analyzes plant leaf images using convolutional neural networks to identify diseases.
+5,Crypto Wallet and Expense Tracker App,Mobile Development,Flutter Dart Firebase REST APIs,Beginner,Cross-platform mobile application allowing users to track daily expenses and monitor real-time cryptocurrency values.
+6,Smart Home IoT Automation Dashboard,Internet of Things,Python Raspberry Pi MQTT HTML JavaScript,Intermediate,Web-based dashboard to remotely monitor and control IoT-connected smart home sensors and actuators.
+7,Autonomous Maze-Solving Robot,Robotics,C++ Arduino Sensors Embedded Systems,Intermediate,Hardware and software implementation of a small robotic vehicle capable of navigating mazes using ultrasonic sensors.
+8,Automated Resume Parser and Job Matcher,Natural Language Processing,Python NLTK SpaCy TF-IDF Streamlit,Intermediate,Parses PDF resumes and extracts candidate skill sets to match against job descriptions using NLP techniques.
+9,Decentralized Voting System,Blockchain,Solidity Ethereum Smart Contracts Web3.js React,Advanced,Secure and transparent electronic voting platform built on Ethereum smart contracts to prevent fraud.
+10,Interactive Data Science Portfolio Builder,Data Science,Python Pandas Matplotlib Streamlit Data Analysis,Beginner,Web app that generates interactive visual analytics dashboards from uploaded CSV datasets without writing code.
